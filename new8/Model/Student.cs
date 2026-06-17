@@ -49,9 +49,8 @@ internal class Student
         string name,
         string surName,
         int age,
-        string studentId,
-        string groupId
-        )
+        string? studentId = null,
+        string? groupId = null)
     {
         this.Name = name;
         this.SurName = surName;
